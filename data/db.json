@@ -1,0 +1,408 @@
+{
+  "quizzes": [
+    {
+      "title": "React",
+      "color": "#EAF4FF",
+      "questions": [
+        {
+          "question": "What problem does the virtual DOM solve in React?",
+          "options": [
+            "Eliminates the need for state",
+            "Reduces direct DOM manipulations for better performance",
+            "Allows JSX compilation",
+            "Handles browser compatibility"
+          ],
+          "answer": "Reduces direct DOM manipulations for better performance"
+        },
+        {
+          "question": "When does useEffect run by default?",
+          "options": [
+            "Only on mount",
+            "Only on unmount",
+            "After every render",
+            "Before rendering"
+          ],
+          "answer": "After every render"
+        },
+        {
+          "question": "What is the correct way to memoize a computed value?",
+          "options": [
+            "useCallback",
+            "useEffect",
+            "useMemo",
+            "React.memo"
+          ],
+          "answer": "useMemo"
+        },
+        {
+          "question": "What does lifting state up mean in React?",
+          "options": [
+            "Moving state to Redux",
+            "Sharing state by moving it to a common parent",
+            "Persisting state to localStorage",
+            "Using context instead of props"
+          ],
+          "answer": "Sharing state by moving it to a common parent"
+        },
+        {
+          "question": "Which scenario best fits React Context usage?",
+          "options": [
+            "Form validation",
+            "Component styling",
+            "Global data like theme or language",
+            "Fetching server data"
+          ],
+          "answer": "Global data like theme or language"
+        },
+        {
+          "question": "Why should keys be unique when rendering lists?",
+          "options": [
+            "For styling",
+            "To improve reconciliation accuracy",
+            "To prevent re-renders",
+            "To avoid runtime errors"
+          ],
+          "answer": "To improve reconciliation accuracy"
+        },
+        {
+          "question": "What is React.memo mainly used for?",
+          "options": [
+            "Handling side effects",
+            "Preventing unnecessary re-renders",
+            "Managing state",
+            "Fetching API data"
+          ],
+          "answer": "Preventing unnecessary re-renders"
+        },
+        {
+          "question": "Which hook is used to persist mutable values without causing re-renders?",
+          "options": [
+            "useState",
+            "useEffect",
+            "useRef",
+            "useCallback"
+          ],
+          "answer": "useRef"
+        },
+        {
+          "question": "What does Suspense primarily enable?",
+          "options": [
+            "Code splitting & lazy loading",
+            "State management",
+            "Form handling",
+            "CSS isolation"
+          ],
+          "answer": "Code splitting & lazy loading"
+        },
+        {
+          "question": "What is the main difference between controlled and uncontrolled inputs?",
+          "options": [
+            "Performance",
+            "Validation",
+            "State ownership",
+            "Browser support"
+          ],
+          "answer": "State ownership"
+        }
+      ]
+    },
+    {
+      "title": "TypeScript",
+      "color": "#EBF7EE",
+      "questions": [
+        {
+          "question": "What is the main advantage of TypeScript over JavaScript?",
+          "options": [
+            "Faster execution",
+            "Static type checking",
+            "Shorter syntax",
+            "Automatic memory management"
+          ],
+          "answer": "Static type checking"
+        },
+        {
+          "question": "What does the 'unknown' type enforce?",
+          "options": [
+            "Implicit any usage",
+            "Type safety before usage",
+            "Runtime validation",
+            "Null-only values"
+          ],
+          "answer": "Type safety before usage"
+        },
+        {
+          "question": "What is the difference between interface and type?",
+          "options": [
+            "Interfaces support declaration merging",
+            "Types are faster",
+            "Interfaces cannot describe objects",
+            "Types can only define primitives"
+          ],
+          "answer": "Interfaces support declaration merging"
+        },
+        {
+          "question": "Which utility type makes all properties optional?",
+          "options": [
+            "Readonly<T>",
+            "Partial<T>",
+            "Pick<T>",
+            "Required<T>"
+          ],
+          "answer": "Partial<T>"
+        },
+        {
+          "question": "What does 'never' represent?",
+          "options": [
+            "Null values",
+            "Undefined values",
+            "A function that never returns",
+            "Any type"
+          ],
+          "answer": "A function that never returns"
+        },
+        {
+          "question": "Which feature allows narrowing types using conditions?",
+          "options": [
+            "Generics",
+            "Type guards",
+            "Interfaces",
+            "Decorators"
+          ],
+          "answer": "Type guards"
+        },
+        {
+          "question": "What does as const do?",
+          "options": [
+            "Makes variables immutable",
+            "Infers literal types",
+            "Enforces readonly classes",
+            "Freezes runtime objects"
+          ],
+          "answer": "Infers literal types"
+        },
+        {
+          "question": "What is a discriminated union?",
+          "options": [
+            "Union of primitives",
+            "Union with shared literal property",
+            "Union of objects only",
+            "Union without overlap"
+          ],
+          "answer": "Union with shared literal property"
+        },
+        {
+          "question": "Which config option avoids implicit any?",
+          "options": [
+            "strictNullChecks",
+            "noImplicitAny",
+            "useUnknown",
+            "forceTypes"
+          ],
+          "answer": "noImplicitAny"
+        },
+        {
+          "question": "What is the purpose of generics?",
+          "options": [
+            "Improve runtime performance",
+            "Provide flexible but type-safe code",
+            "Prevent inheritance",
+            "Restrict object structures"
+          ],
+          "answer": "Provide flexible but type-safe code"
+        }
+      ]
+    },
+    {
+      "title": "Node.js",
+      "color": "#FFF6E5",
+      "questions": [
+        {
+          "question": "What is Node.js primarily designed for?",
+          "options": [
+            "CPU-intensive tasks",
+            "Real-time & scalable network applications",
+            "Desktop GUI apps",
+            "Game engines"
+          ],
+          "answer": "Real-time & scalable network applications"
+        },
+        {
+          "question": "What does the event loop handle?",
+          "options": [
+            "Memory allocation",
+            "Synchronous code",
+            "Asynchronous operations",
+            "HTTP parsing"
+          ],
+          "answer": "Asynchronous operations"
+        },
+        {
+          "question": "Which module is used to create a server?",
+          "options": [
+            "net",
+            "server",
+            "http",
+            "fs"
+          ],
+          "answer": "http"
+        },
+        {
+          "question": "What is non-blocking I/O?",
+          "options": [
+            "Parallel execution",
+            "Code that blocks event loop",
+            "Async operations without waiting",
+            "Multithreading"
+          ],
+          "answer": "Async operations without waiting"
+        },
+        {
+          "question": "What is the purpose of middleware in Express?",
+          "options": [
+            "Database communication",
+            "Request lifecycle handling",
+            "UI rendering",
+            "Server creation"
+          ],
+          "answer": "Request lifecycle handling"
+        },
+        {
+          "question": "Which status code means resource created?",
+          "options": ["200", "201", "400", "500"],
+          "answer": "201"
+        },
+        {
+          "question": "What does process.env store?",
+          "options": [
+            "Browser variables",
+            "Runtime configuration variables",
+            "API responses",
+            "Server logs"
+          ],
+          "answer": "Runtime configuration variables"
+        },
+        {
+          "question": "What is clustering used for?",
+          "options": [
+            "Logging",
+            "CPU utilization",
+            "Caching",
+            "Database scaling"
+          ],
+          "answer": "CPU utilization"
+        },
+        {
+          "question": "What happens if an error is not handled in a promise?",
+          "options": [
+            "Nothing",
+            "Application crashes",
+            "Unhandled rejection warning",
+            "Promise retries automatically"
+          ],
+          "answer": "Unhandled rejection warning"
+        },
+        {
+          "question": "Which tool restarts Node server on file changes?",
+          "options": ["pm2", "nodemon", "webpack", "eslint"],
+          "answer": "nodemon"
+        }
+      ]
+    },
+    {
+      "title": "PostgreSQL",
+      "color": "#F0EFFF",
+      "questions": [
+        {
+          "question": "What type of database is PostgreSQL?",
+          "options": [
+            "NoSQL",
+            "In-memory",
+            "Relational",
+            "Graph"
+          ],
+          "answer": "Relational"
+        },
+        {
+          "question": "What does ACID stand for?",
+          "options": [
+            "Atomicity, Consistency, Isolation, Durability",
+            "Accuracy, Consistency, Integrity, Durability",
+            "Atomic, Concurrent, Indexed, Durable",
+            "Access, Control, Integrity, Data"
+          ],
+          "answer": "Atomicity, Consistency, Isolation, Durability"
+        },
+        {
+          "question": "Which command is used to remove all rows from a table quickly?",
+          "options": ["DELETE", "DROP", "TRUNCATE", "REMOVE"],
+          "answer": "TRUNCATE"
+        },
+        {
+          "question": "What is an index used for?",
+          "options": [
+            "Data consistency",
+            "Fast data retrieval",
+            "Data encryption",
+            "Memory optimization"
+          ],
+          "answer": "Fast data retrieval"
+        },
+        {
+          "question": "What does a foreign key enforce?",
+          "options": [
+            "Performance",
+            "Referential integrity",
+            "Uniqueness",
+            "Indexing"
+          ],
+          "answer": "Referential integrity"
+        },
+        {
+          "question": "What is a transaction?",
+          "options": [
+            "A table join",
+            "A temporary query",
+            "A sequence of operations executed as a unit",
+            "A stored function"
+          ],
+          "answer": "A sequence of operations executed as a unit"
+        },
+        {
+          "question": "Which command rolls back changes?",
+          "options": ["COMMIT", "SAVE", "UNDO", "ROLLBACK"],
+          "answer": "ROLLBACK"
+        },
+        {
+          "question": "What does JSONB provide over JSON?",
+          "options": [
+            "Smaller size",
+            "Faster querying",
+            "Automatic validation",
+            "Strict schema"
+          ],
+          "answer": "Faster querying"
+        },
+        {
+          "question": "What is normalization?",
+          "options": [
+            "Indexing data",
+            "Reducing redundancy",
+            "Improving security",
+            "Flattening tables"
+          ],
+          "answer": "Reducing redundancy"
+        },
+        {
+          "question": "Which join returns only matching rows?",
+          "options": [
+            "LEFT JOIN",
+            "RIGHT JOIN",
+            "FULL JOIN",
+            "INNER JOIN"
+          ],
+          "answer": "INNER JOIN"
+        }
+      ]
+    }
+  ]
+}
