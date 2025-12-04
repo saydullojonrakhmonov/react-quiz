@@ -1,27 +1,47 @@
-import { use, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
+export function useFetch<T>(url: string) {
+  const [data, setData] = useState<T | null>(null);
+  const [isPending, setIsPending] = useState<boolean>(false);
+  const [error, setError] = useState<string | null>(null);
 
-export function useFetch(url: string) {
-    const [data, setData] = useState(null);
-    const [isPending, setIsPending] = useState(false);
-    const [error, setError] = useState(null);
+  useEffect(() => {
+    const controller = new AbortController();
 
+    const fetchData = async () => {
+      setIsPending(true);
+      setError(null);
 
-    useEffect(() => {
-        const fetchData = async () => {
-            setIsPending(true);
-            try {
-                const req = await fetch(url)
-                if (!req.ok) throw new Error(req.statusText)
-                const data = await req.json()
-                setData(data)
-                setIsPending(false);
-            } catch (error: string | any) {
-                setError(error);
-                setIsPending(false);
-            }
+      try {
+        const response = await fetch(url, {
+          signal: controller.signal,
+        });
+
+        if (!response.ok) {
+          throw new Error(`Error ${response.status}: ${response.statusText}`);
         }
-        fetchData()
-    }, [url])
-    return {data, isPending, error}
+
+        const json: T = await response.json();
+        setData(json);
+      } catch (err) {
+        if (err instanceof Error) {
+          if (err.name !== "AbortError") {
+            setError(err.message);
+          }
+        } else {
+          setError("Unknown error occurred");
+        }
+      } finally {
+        setIsPending(false);
+      }
+    };
+
+    fetchData();
+
+    return () => {
+      controller.abort(); // ✅ cancel request on unmount
+    };
+  }, [url]);
+
+  return { data, isPending, error };
 }
